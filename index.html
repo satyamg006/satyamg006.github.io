@@ -723,6 +723,19 @@ html:not(.still) #msk{display:block;position:absolute;inset:0;z-index:2;pointer-
 #process .pt .pd{margin:6px 0 0!important;padding:0!important;text-align:left}
 #vg{display:block;position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
 }
+@media(max-width:599px){
+#vg{display:none!important}
+#process .pg{display:block!important;max-width:420px;margin:16px auto 0}
+#process .pg:before{content:"Ease out";position:absolute;right:24%;top:2px;font:400 12px/1 Inter,sans-serif;color:#b9bdc4}
+#process .pg:after{content:"Ease in";display:block;text-align:left;font:400 12px/1 Inter,sans-serif;color:#b9bdc4;margin-top:8px;padding-left:4%}
+#process ol{margin-top:20px!important}
+#process .ps{position:relative!important;top:auto!important;left:auto!important;margin:0!important;padding:15px 0 15px 38px!important;border-top:1px solid #ffffff17}
+#process .ps:last-child{padding-bottom:0!important}
+#process .pt:before{display:block!important;content:""!important;position:absolute!important;left:3px;top:21px;width:11px!important;height:11px!important;margin:0!important;background:var(--c)!important;border:2px solid #fff;transform:rotate(45deg)}
+#process .ps:last-child .pt:before{left:2px;top:19px;width:16px!important;height:17px!important;border:0;transform:none;background:#1a6bff!important;clip-path:polygon(8% 0,100% 50%,8% 100%)}
+#process .pt h3{font-size:18px!important}
+#process .pt .pd{margin-top:4px!important;font-size:14px!important}
+}
 </style><script id="phone2js">(()=>{
 const R=document.documentElement,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),sm=v=>{v=cl(v,0,1);return v*v*(3-2*v)};
 /* ---- Skills: a centred drum inside the sticky screen, so nothing has to chase the scroll */
